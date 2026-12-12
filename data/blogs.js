@@ -1,5 +1,28 @@
 export const blogsPosts4 = [
   {
+    id: 43,
+    slug: "seo-vs-aeo-vs-geo",
+    category: "SEO",
+    imgSrc: "/assets/images/blog/seo-vs-aeo-vs-geo.jpg",
+    imgAlt: "SEO vs AEO vs GEO: Why Your Business Needs All Three",
+    imgCaption: "SEO vs AEO vs GEO: Why Your Business Needs All Three",
+    title: "SEO vs AEO vs GEO: Why Your Business Needs All Three",
+    titleSv: "SEO vs AEO vs GEO: Därför behöver ditt företag alla tre",
+    authorImg: "/assets/images/avatars/01.png",
+    authorAlt: "Alva Tech",
+    desc: "Discover the differences between SEO, AEO and GEO and how AlvaTech helps businesses improve search rankings, AI visibility and digital growth.",
+    descSv:
+      "Upptäck skillnaderna mellan SEO, AEO och GEO och hur AlvaTech hjälper företag att förbättra sin sökrankning, AI-synlighet och digitala tillväxt.",
+    authorName: "Alva Tech",
+    date: "Dec 12, 2026",
+    metaTitle: "SEO vs AEO vs GEO: Why You Need All Three | AlvaTech",
+    metaTitleSv: "SEO vs AEO vs GEO: Därför behövs alla tre | AlvaTech",
+    metaDescription:
+      "Discover the differences between SEO, AEO and GEO and how AlvaTech helps businesses improve search rankings, AI visibility and digital growth.",
+    metaDescriptionSv:
+      "Upptäck skillnaderna mellan SEO, AEO och GEO och hur AlvaTech hjälper företag att förbättra sin sökrankning, AI-synlighet och digitala tillväxt.",
+  },
+  {
     id: 42,
     slug: "ai-drivet-erp",
     category: "Business",
