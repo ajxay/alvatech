@@ -1,5 +1,28 @@
 export const blogsPosts4 = [
   {
+    id: 44,
+    slug: "how-zoho-zia-ai-transforms-business-operations",
+    category: "Business",
+    imgSrc: "/assets/images/blog/how-zoho-zia-ai-transforms-business-operations.jpg",
+    imgAlt: "How Zoho Zia AI Is Transforming Business Operations",
+    imgCaption: "How Zoho Zia AI Is Transforming Business Operations",
+    title: "How Zoho Zia AI Is Transforming Business Operations",
+    titleSv: "Hur Zoho Zia AI förändrar företagens verksamhet",
+    authorImg: "/assets/images/avatars/01.png",
+    authorAlt: "Alva Tech",
+    desc: "Discover how Zoho Zia AI improves sales, automates workflows and delivers actionable business insights. Transform your operations with AlvaTech.",
+    descSv:
+      "Upptäck hur Zoho Zia AI förbättrar försäljning, automatiserar arbetsflöden och ger värdefulla affärsinsikter. Effektivisera din verksamhet med AlvaTech.",
+    authorName: "Alva Tech",
+    date: "Dec 16, 2026",
+    metaTitle: "How Zoho Zia AI Transforms Business Operations | AlvaTech",
+    metaTitleSv: "Så förändrar Zoho Zia AI företagens verksamhet | AlvaTech",
+    metaDescription:
+      "Discover how Zoho Zia AI improves sales, automates workflows and delivers actionable business insights. Transform your operations with AlvaTech.",
+    metaDescriptionSv:
+      "Upptäck hur Zoho Zia AI förbättrar försäljning, automatiserar arbetsflöden och ger värdefulla affärsinsikter. Effektivisera din verksamhet med AlvaTech.",
+  },
+  {
     id: 43,
     slug: "seo-vs-aeo-vs-geo",
     category: "SEO",
