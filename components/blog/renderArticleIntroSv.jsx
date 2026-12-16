@@ -3998,7 +3998,7 @@ function ZohoZiaArticleIntroSv() {
         På AlvaTech hjälper vi företag att gå bortom traditionella CRM-implementeringar genom att utveckla skräddarsydda lösningar som stödjer intelligent automatisering och digital transformation.
       </p>
       <p className="mb-3">
-        Genom våra <Link href="/services/crm-and-erp-solutions">Zoho-konsulttjänster och implementeringslösningar</Link> hjälper vi företag att skapa skalbara CRM-miljöer som är anpassade efter deras verksamhetsbehov.
+        Genom våra <Link href="/services/zoho-consulting-and-implementation">Zoho-konsulttjänster och implementeringslösningar</Link> hjälper vi företag att skapa skalbara CRM-miljöer som är anpassade efter deras verksamhetsbehov.
       </p>
       <p className="mb-2">Vårt arbetssätt omfattar:</p>
       <ul className="list-disc list-inside mb-3 pl-5 marker:text-primary">
