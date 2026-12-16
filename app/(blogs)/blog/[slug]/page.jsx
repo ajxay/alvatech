@@ -2,8 +2,12 @@ import Header2 from "@/components/headers/Header2";
 import Newsletter from "@/components/blog/Newsletter";
 import Footer1 from "@/components/footers/Footer1";
 import BlogDetails1 from "@/components/blog/BlogDetails1";
-import { getBlogBySlug } from "@/data/blogs";
-import { canonicalFor, defaultSiteMetadata } from "@/data/pageMeta";
+import { getBlogBySlug, isSwedishSlug } from "@/data/blogs";
+import {
+  canonicalFor,
+  canonicalForLanguagePaths,
+  defaultSiteMetadata,
+} from "@/data/pageMeta";
 import { notFound, redirect } from "next/navigation";
 
 export async function generateMetadata(props) {
@@ -18,20 +22,38 @@ export async function generateMetadata(props) {
     };
   }
 
+  const onSwedishSlug = isSwedishSlug(blogItem, slug);
+
+  // A post with its own Swedish URL pairs the two paths through hreflang;
+  // every other post keeps one path and varies by `?lang=`.
+  const alternates = blogItem.slugSv
+    ? canonicalForLanguagePaths({
+        current: onSwedishSlug
+          ? `/blog/${blogItem.slugSv}`
+          : `/blog/${blogItem.slug}`,
+        en: `/blog/${blogItem.slug}`,
+        sv: `/blog/${blogItem.slugSv}`,
+      })
+    : canonicalFor(`/blog/${blogItem.slug}`);
+
+  const preferSwedish = onSwedishSlug || !blogItem.slugSv;
+
   return {
     title:
-      blogItem.metaTitleSv ||
+      (preferSwedish ? blogItem.metaTitleSv : blogItem.metaTitle) ||
       blogItem.metaTitle ||
-      blogItem.titleSv ||
+      blogItem.metaTitleSv ||
       blogItem.title ||
       defaultSiteMetadata.title,
     description:
-      blogItem.metaDescriptionSv ||
+      (preferSwedish
+        ? blogItem.metaDescriptionSv
+        : blogItem.metaDescription) ||
       blogItem.metaDescription ||
-      blogItem.descSv ||
+      blogItem.metaDescriptionSv ||
       blogItem.desc ||
       defaultSiteMetadata.description,
-    alternates: canonicalFor(`/blog/${blogItem.slug}`),
+    alternates,
   };
 }
 
@@ -44,7 +66,8 @@ export default async function BlogPostPage(props) {
     notFound();
   }
 
-  if (String(slug) !== blogItem.slug) {
+  // The Swedish slug is a real URL of its own, so it is served, not redirected.
+  if (String(slug) !== blogItem.slug && !isSwedishSlug(blogItem, slug)) {
     redirect(`/blog/${blogItem.slug}`);
   }
 

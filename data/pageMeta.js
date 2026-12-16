@@ -70,6 +70,28 @@ export function canonicalFor(pathname) {
   };
 }
 
+/**
+ * Canonical + hreflang for a page whose languages live on separate paths,
+ * rather than on one path with `?lang=`. `current` self-references as the
+ * canonical; each language points at its own URL.
+ */
+export function canonicalForLanguagePaths({ current, en, sv }) {
+  const currentPath = normalizePathname(current);
+  const enPath = normalizePathname(en);
+  const svPath = normalizePathname(sv);
+  const enHref = `${SITE_ORIGIN}${enPath}?lang=en`;
+  const svHref = `${SITE_ORIGIN}${svPath}`;
+
+  return {
+    canonical: currentPath,
+    languages: {
+      en: enHref,
+      sv: svHref,
+      "x-default": svHref,
+    },
+  };
+}
+
 /** Next.js metadata object for a route path (e.g. `/about-us`), including canonical + hreflang. */
 export function pageMetadataFor(pathname) {
   const key = normalizePathname(pathname);

@@ -13,7 +13,10 @@ export default function BlogDetails1({ blogItem: rawBlogItem }) {
   const isSv = i18n.language === "sv";
   const blogItem = localizePost(rawBlogItem, i18n.language);
   const articleId = Number(blogItem?.id);
-  const articleSlug = rawBlogItem?.slug || blogItem?.slug;
+  // Share and copy links must carry the URL of the language being read, so a
+  // post with its own Swedish URL is shared as that, not as its default slug.
+  const articleSlug =
+    (isSv && rawBlogItem?.slugSv) || rawBlogItem?.slug || blogItem?.slug;
   const bestAiForShopifyArticle = articleId === 26 && !isSv;
   const baseUrl = typeof window !== "undefined" ? window.location.origin : "";
   const currentBlogUrl = `${baseUrl}/blog/${articleSlug}`;

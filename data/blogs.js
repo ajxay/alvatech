@@ -2,6 +2,7 @@ export const blogsPosts4 = [
   {
     id: 44,
     slug: "how-zoho-zia-ai-transforms-business-operations",
+    slugSv: "sa-forandrar-zoho-zia-ai-foretagsverksamheten",
     category: "Business",
     imgSrc: "/assets/images/blog/how-zoho-zia-ai-transforms-business-operations.jpg",
     imgAlt: "How Zoho Zia AI Is Transforming Business Operations",
@@ -466,10 +467,47 @@ export function getBlogBySlug(slugOrLegacyId) {
   const value = String(slugOrLegacyId ?? "");
   const bySlug = allBlogs.find((b) => b.slug === value);
   if (bySlug) return bySlug;
+  const bySwedishSlug = allBlogs.find((b) => b.slugSv === value);
+  if (bySwedishSlug) return bySwedishSlug;
   if (/^\d+$/.test(value)) {
     return allBlogs.find((b) => String(b.id) === value) ?? null;
   }
   return null;
+}
+
+/** True when `slug` is a post's Swedish-language URL rather than its default one. */
+export function isSwedishSlug(post, slug) {
+  return Boolean(post?.slugSv) && String(slug) === post.slugSv;
+}
+
+/**
+ * The path a blog URL should move to when the reader switches language, or
+ * null when it is already right. Only posts that have their own Swedish URL
+ * can be wrong, so every other path is left alone.
+ */
+export function getPathForLocale(pathname, locale) {
+  const path = String(pathname ?? "").replace(/\/+$/, "");
+  if (!path.startsWith("/blog/")) return null;
+  const slug = path.slice("/blog/".length);
+  if (!slug || slug.includes("/")) return null;
+
+  const post = allBlogs.find((b) => b.slug === slug || b.slugSv === slug);
+  if (!post?.slugSv) return null;
+
+  const wanted = locale === "sv" ? post.slugSv : post.slug;
+  return wanted === slug ? null : `/blog/${wanted}`;
+}
+
+/**
+ * The locale a pathname pins by itself, or null.
+ * A post reached through its Swedish slug must render in Swedish whatever
+ * language the visitor last chose, so the URL and the content agree.
+ */
+export function getForcedLocaleForPath(pathname) {
+  const path = String(pathname ?? "").replace(/\/+$/, "");
+  const slug = path.startsWith("/blog/") ? path.slice("/blog/".length) : "";
+  if (!slug) return null;
+  return allBlogs.some((b) => b.slugSv === slug) ? "sv" : null;
 }
 
 /** Returns the post with title/desc swapped to Swedish when the active language is Swedish. */
