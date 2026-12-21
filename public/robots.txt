@@ -1,6 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /contact-us
 Disallow: /shop-cart
 Disallow: /shop-checkout
 Disallow: /page-terms
