@@ -36,7 +36,7 @@ export const footerLinks = [
     links: [
       { href: "/about-us", labelKey: "about" },
       { href: "/contact-us", labelKey: "contactUs" },
-      { href: "/blog", labelKey: "blogs" },
+      { href: "/blogg", labelKey: "blogs" },
       { href: "/page-terms", labelKey: "termsOfService" },
       { href: "/page-privacy", labelKey: "privacyPolicy" },
       { href: "/contact-us", labelKey: "scheduleCall" },
@@ -59,7 +59,7 @@ export const footerLinks2 = [
   {
     header: "Blog",
     links: [
-      { href: "/blog", label: "Classic" },
+      { href: "/blogg", label: "Classic" },
       { href: "/blog-2cols", label: "Grid 2 cols" },
       { href: "/blog-3cols", label: "Grid 3 cols" },
       { href: "/blog-4cols", label: "Grid 4 cols" },
@@ -142,7 +142,7 @@ export const footerLinks3 = [
   {
     title: "Social",
     links: [
-      { href: "/blog", label: "Social" },
+      { href: "/blogg", label: "Social" },
       { href: "/blog-details/1", label: "Twitter" },
       { href: "/page-terms", label: "LinkedIn" },
       { href: "/page-not-found", label: "Facebook" },
@@ -154,7 +154,7 @@ export const footerLinks3 = [
   {
     title: "Legal",
     links: [
-      { href: "/blog", label: "Legal" },
+      { href: "/blogg", label: "Legal" },
       { href: "/blog-details/1", label: "Terms" },
       { href: "/page-terms", label: "Privacy" },
       { href: "/page-not-found", label: "Cookies" },
@@ -184,7 +184,7 @@ export const footerLinks4 = [
       { text: "About us", href: "/about-us", isLink: true },
       { text: "Careers", href: "#", isLink: true },
       { text: "Press", href: "#" },
-      { text: "News", href: "/blog", isLink: true },
+      { text: "News", href: "/blogg", isLink: true },
       { text: "Media kit", href: "#" },
       { text: "Contact", href: "/page-contacct", isLink: true },
     ],
@@ -192,7 +192,7 @@ export const footerLinks4 = [
   {
     title: "Resources",
     links: [
-      { text: "Blog", href: "/blog", isLink: true },
+      { text: "Blog", href: "/blogg", isLink: true },
       { text: "Newsletter", href: "#" },
       { text: "Events", href: "#" },
       { text: "Help center", href: "#" },
@@ -271,14 +271,14 @@ export const footerLinks6 = [
       { text: "About us", href: "/about-us", isLink: true },
       { text: "Careers", href: "#", isLink: true },
       { text: "Press", href: "#", isLink: false },
-      { text: "News", href: "/blog", isLink: true },
+      { text: "News", href: "/blogg", isLink: true },
       { text: "Media kit", href: "#", isLink: false },
       { text: "Contact", href: "/page-contacct", isLink: true },
     ],
   },
   {
     links: [
-      { text: "Blog", href: "/blog", isLink: true },
+      { text: "Blog", href: "/blogg", isLink: true },
       { text: "Newsletter", href: "#", isLink: false },
       { text: "Events", href: "#", isLink: false },
       { text: "Help center", href: "#", isLink: false },

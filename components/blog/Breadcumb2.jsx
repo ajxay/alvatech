@@ -26,7 +26,7 @@ export default function Breadcumb2({ category }) {
             <i className="unicon-chevron-right fw-medium opacity-50 rtl:rotate-180" />
           </li>
           <li>
-            <Link href={`/blog`}>Blog</Link>
+            <Link href={`/blogg`}>Blog</Link>
           </li>
           <li>
             <i className="unicon-chevron-right fw-medium opacity-50 rtl:rotate-180" />

@@ -21,7 +21,7 @@ export default function BlogDetails1({ blogItem: rawBlogItem }) {
   const bestAiForShopifyArticle = articleId === 26 && !isSv;
   // Built from the known site origin rather than window.location, so the server
   // and the client render identical share URLs and the markup hydrates cleanly.
-  const currentBlogUrl = `${SITE_ORIGIN}/blog/${articleSlug}`;
+  const currentBlogUrl = `${SITE_ORIGIN}/blogg/${articleSlug}`;
   const encodedBlogUrl = encodeURIComponent(currentBlogUrl);
   const encodedBlogTitle = encodeURIComponent(blogItem?.title || "");
   const facebookShareUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodedBlogUrl}`;
@@ -83,7 +83,7 @@ export default function BlogDetails1({ blogItem: rawBlogItem }) {
               <i className="unicon-chevron-right fw-medium opacity-50 rtl:rotate-180" />
             </li>
             <li>
-              <Link href={`/blog`}>{t("blog.breadcrumbBlog")}</Link>
+              <Link href={`/blogg`}>{t("blog.breadcrumbBlog")}</Link>
             </li>
             <li>
               <i className="unicon-chevron-right fw-medium opacity-50 rtl:rotate-180" />
@@ -504,7 +504,7 @@ export default function BlogDetails1({ blogItem: rawBlogItem }) {
                         height="853"
                       />
                       <Link
-                        href={`/blog/${prevBlog.slug}`}
+                        href={`/blogg/${prevBlog.slug}`}
                         className="position-cover"
                         data-caption={prevBlog.title}
                       ></Link>
@@ -515,7 +515,7 @@ export default function BlogDetails1({ blogItem: rawBlogItem }) {
                     <h6 className="h6 lg:h5 m-0">{prevBlog.title}</h6>
                   </div>
                   <Link
-                    href={`/blog/${prevBlog.slug}`}
+                    href={`/blogg/${prevBlog.slug}`}
                     className="position-cover"
                   ></Link>
                 </div>
@@ -534,14 +534,14 @@ export default function BlogDetails1({ blogItem: rawBlogItem }) {
                         height="853"
                       />
                       <Link
-                        href={`/blog/${nextBlog.slug}`}
+                        href={`/blogg/${nextBlog.slug}`}
                         className="position-cover"
                         data-caption={nextBlog.title}
                       ></Link>
                     </figure>
                   </div>
                   <Link
-                    href={`/blog/${nextBlog.slug}`}
+                    href={`/blogg/${nextBlog.slug}`}
                     className="position-cover"
                   ></Link>
                 </div>

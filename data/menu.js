@@ -36,7 +36,7 @@ export const menuItems = [
   },
   {
     id: 3,
-    href: "/blog",
+    href: "/blogg",
     tKey: "footer.links.blog",
   },
   // Resources dropdown — commented out; Blog is a top-level link instead
@@ -45,7 +45,7 @@ export const menuItems = [
   //   tKey: "nav.menu.resources",
   //   subItems: [
   //     {
-  //       href: "/blog",
+  //       href: "/blogg",
   //       tKey: "footer.links.blog",
   //     },
   //     {
@@ -211,7 +211,7 @@ export const pagesData = [
     header: "CMS Pages",
     items: [
       {
-        href: "/blog",
+        href: "/blogg",
         label: "Modern",
       },
       {
@@ -435,7 +435,7 @@ export const othermenuItems = [
   { href: "#-detail/2", icon: "unicon-wikis", title: "Job details" },
   { href: "/contact-us", icon: "unicon-wikis", title: "Contact" },
   { href: "/page-contact-2", icon: "unicon-wikis", title: "Contact v2" },
-  { href: "/blog", icon: "unicon-course", title: "Blog" },
+  { href: "/blogg", icon: "unicon-course", title: "Blog" },
   { href: "/blog-details/1", icon: "unicon-course", title: "Blog details" },
   {
     href: "/blog-details-2/2",
@@ -572,7 +572,7 @@ export const links = [
   // },
   {
     id: 4,
-    href: "/blog",
+    href: "/blogg",
     tKey: "footer.links.blog",
     isInternal: true,
   },

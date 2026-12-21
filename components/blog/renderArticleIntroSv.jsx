@@ -2542,7 +2542,7 @@ function HauntedShopifyStoreArticleIntroSv() {
         <li><b>SEO och konverteringsoptimering:</b> När webbutiken väl är snabb hjälper vi dig att omvandla förbättrad prestanda till bättre synlighet och fler intäkter.</li>
       </ul>
       <p className="mb-4">
-        Läs mer om våra tjänster inom <Link href="/services/custom-ecommerce-shopify-development-services">Shopify och e-handelsutveckling</Link> och <Link href="/services/digital-marketing-services">digital marknadsföring</Link>, eller ta reda på <Link href="/blog/byta-e-handelsplattform-10-tecken">när det är dags att byta e-handelsplattform</Link>.
+        Läs mer om våra tjänster inom <Link href="/services/custom-ecommerce-shopify-development-services">Shopify och e-handelsutveckling</Link> och <Link href="/services/digital-marketing-services">digital marknadsföring</Link>, eller ta reda på <Link href="/blogg/byta-e-handelsplattform-tecken">när det är dags att byta e-handelsplattform</Link>.
       </p>
 
       <h4 className="h4 xl:h3 mt-5 mb-2 xl:mb-3 " style={{ color: "#86BC40" }}>Vanliga frågor om hastigheten i Shopify-butiker</h4>

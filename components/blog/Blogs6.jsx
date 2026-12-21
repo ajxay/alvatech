@@ -29,7 +29,7 @@ export default function Blogs6() {
                       <article className="post type-post panel vstack gap-3 rounded-3 p-2 pb-3 bg-secondary dark:bg-gray-800">
                         <Link
                           className="position-absolute top-0 ltr:start-0 rtl:end-0 m-3 fs-7 fw-bold text-none z-1 bg-primary text-white py-narrow px-1"
-                          href={`/blog`}
+                          href={`/blogg`}
                           style={{ borderRadius: 8 }}
                         >
                           {elm.category}
@@ -43,7 +43,7 @@ export default function Blogs6() {
                             alt="How can marketing help your business?"
                           />
                           <Link
-                            href={`/blog/${elm.slug}`}
+                            href={`/blogg/${elm.slug}`}
                             className="position-cover"
                             data-caption="How can marketing help your business?"
                           ></Link>
@@ -52,7 +52,7 @@ export default function Blogs6() {
                           <h3 className="h6 sm:h5 xl:h4 m-0 m-0">
                             <Link
                               className="text-none"
-                              href={`/blog/${elm.slug}`}
+                              href={`/blogg/${elm.slug}`}
                             >
                               {elm.title}
                             </Link>

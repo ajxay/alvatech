@@ -1,8 +1,7 @@
 export const blogsPosts4 = [
   {
     id: 44,
-    slug: "how-zoho-zia-ai-transforms-business-operations",
-    slugSv: "sa-forandrar-zoho-zia-ai-foretagsverksamheten",
+    slug: "zoho-zia-ai-effektivisera",
     category: "Business",
     imgSrc: "/assets/images/blog/how-zoho-zia-ai-transforms-business-operations.jpg",
     imgAlt: "How Zoho Zia AI Is Transforming Business Operations",
@@ -48,7 +47,7 @@ export const blogsPosts4 = [
   },
   {
     id: 42,
-    slug: "ai-drivet-erp",
+    slug: "ai-erp-lagerhantering-leveranskedjor",
     category: "Business",
     imgSrc: "/assets/images/blog/ai-drivet-erp.webp",
     imgAlt: "How AI-Driven ERP Systems Can Improve Inventory and Supply Chain Management",
@@ -94,7 +93,7 @@ export const blogsPosts4 = [
   },
   {
     id: 40,
-    slug: "ai-sokmotoroptimering",
+    slug: "citeras-i-chatgpt-google-ai-overviews",
     category: "SEO",
     imgSrc: "/assets/images/blog/ai-sokmotoroptimering.jpg",
     imgAlt: "How to Get Your Website Cited in ChatGPT, Google AI Overviews and Other AI Search Results",
@@ -119,7 +118,7 @@ export const blogsPosts4 = [
   },
   {
     id: 39,
-    slug: "langsam-shopify-butik-7-tecken",
+    slug: "shopify-butik-hemsokt-ladda-snabbare",
     category: "Shopify",
     imgSrc: "/assets/images/blog/langsam-shopify-butik-7-tecken.jpg",
     imgAlt: "7 Scary Signs Your Shopify Store Is Haunted by Slow Load Times",
@@ -143,7 +142,7 @@ export const blogsPosts4 = [
   },
   {
     id: 38,
-    slug: "shopify-butik-laddar-langsamt",
+    slug: "varfor-laddar-shopify-butiken-langsamt",
     category: "Shopify",
     imgSrc: "/assets/images/blog/shopify-butik-laddar-langsamt.jpg",
     imgAlt: "Why Is My Shopify Store Loading Slowly? 7 Causes & Fixes",
@@ -166,7 +165,7 @@ export const blogsPosts4 = [
   },
   {
     id: 37,
-    slug: "byta-e-handelsplattform-10-tecken",
+    slug: "byta-e-handelsplattform-tecken",
     category: "Strategy",
     imgSrc: "/assets/images/blog/byta-e-handelsplattform-10-tecken.jpg",
     imgAlt: "When Is It Time to Switch E-commerce Platforms? 10 Clear Signs",
@@ -189,7 +188,7 @@ export const blogsPosts4 = [
   },
   {
     id: 36,
-    slug: "integrate-vipps-swish-shopify-checkout",
+    slug: "vipps-swish-shopify-kassa",
     category: "Shopify",
     imgSrc: "/assets/images/blog/integrate-vipps-swish-shopify-checkout.jpg",
     imgAlt: "How to Integrate Vipps and Swish Into Your Shopify Checkout",
@@ -212,7 +211,7 @@ export const blogsPosts4 = [
   },
   {
     id: 35,
-    slug: "klarna-vs-qliro-vs-swish-shopify-conversion",
+    slug: "klarna-vs-qliro-vs-swish-shopify",
     category: "Shopify",
     imgSrc: encodeURI("/assets/images/blog/Klarna vs Qliro vs Swish on Shopify.jpg"),
     imgAlt: "Klarna vs Qliro vs Swish on Shopify: Which Payment Option Converts Best?",
@@ -235,7 +234,7 @@ export const blogsPosts4 = [
   },
   {
     id: 34,
-    slug: "fran-vendre-till-shopify-plus-migrering",
+    slug: "vendre-till-shopify-plus-migrering",
     category: "Shopify",
     imgSrc: encodeURI(
       "/assets/images/blog/From Vendre to Shopify Plus Migration.jpg",
@@ -260,7 +259,7 @@ export const blogsPosts4 = [
   },
   {
     id: 33,
-    slug: "varfor-svenska-foretag-byter-till-shopify",
+    slug: "svenska-foretag-byter-till-shopify",
     category: "Shopify",
     imgSrc: encodeURI("/assets/images/blog/Why-Swedish.jpeg"),
     imgAlt: "Why Swedish Businesses Are Switching to Shopify — and When It's the Right Call",
@@ -285,7 +284,7 @@ export const blogsPosts4 = [
   },
   {
     id: 26,
-    slug: "basta-ai-verktygen-for-shopify-butiksagare",
+    slug: "basta-ai-verktyg-shopify",
     category: "Shopify",
     imgSrc: encodeURI(
       "/assets/images/blog/The Best AI Tools for Shopify Store Owners.jpg",
@@ -304,7 +303,7 @@ export const blogsPosts4 = [
   },
   {
     id: 27,
-    slug: "toppfunktioner-salesforce-commerce-cloud-webbutiker",
+    slug: "salesforce-commerce-cloud-funktioner",
     category: "Salesforce",
     imgSrc: encodeURI(
       "/assets/images/blog/Top Features of Salesforce Commerce Cloud for Online Stores_.jpg",
@@ -329,7 +328,7 @@ export const blogsPosts4 = [
   },
   {
     id: 28,
-    slug: "allt-om-andromeda-meta-annonser",
+    slug: "andromeda-meta-annonser",
     category: "Meta Ads",
     imgSrc: encodeURI(
       "/assets/images/blog/Everything You Need to Know About Andromeda Meta Ads_.jpg",
@@ -354,7 +353,7 @@ export const blogsPosts4 = [
   },
   {
     id: 29,
-    slug: "darfor-behover-ditt-foretag-e-handelswebbplats-2026",
+    slug: "e-handelswebbplats-2026",
     category: "Ecommerce",
     imgSrc: encodeURI(
       "/assets/images/blog/Why Your Business Needs an Ecommerce Website in 2026.jpg",
@@ -379,7 +378,7 @@ export const blogsPosts4 = [
   },
   {
     id: 30,
-    slug: "optimera-webbplats-for-ai-sokmotorer",
+    slug: "optimera-webbplats-ai-sokmotorer",
     category: "SEO",
     imgSrc: encodeURI(
       "/assets/images/blog/How to Optimize Your Website for AI Search Engines.jpg",
@@ -398,7 +397,7 @@ export const blogsPosts4 = [
   },
   {
     id: 31,
-    slug: "ar-instagram-hashtags-doda-2026",
+    slug: "instagram-hashtags-2026",
     category: "Marketing",
     imgSrc: encodeURI(
       "/assets/images/blog/Are Instagram hashtags dead by 2026_.jpg",
@@ -417,7 +416,7 @@ export const blogsPosts4 = [
   },
   {
     id: 32,
-    slug: "vad-ar-generative-engine-optimization-geo",
+    slug: "generative-engine-optimization-geo",
     category: "Shopify",
     imgSrc: encodeURI(
       "/assets/images/blog/What is Generative Engine Optimization (GEO)_.jpg",
@@ -487,15 +486,15 @@ export function isSwedishSlug(post, slug) {
  */
 export function getPathForLocale(pathname, locale) {
   const path = String(pathname ?? "").replace(/\/+$/, "");
-  if (!path.startsWith("/blog/")) return null;
-  const slug = path.slice("/blog/".length);
+  if (!path.startsWith("/blogg/")) return null;
+  const slug = path.slice("/blogg/".length);
   if (!slug || slug.includes("/")) return null;
 
   const post = allBlogs.find((b) => b.slug === slug || b.slugSv === slug);
   if (!post?.slugSv) return null;
 
   const wanted = locale === "sv" ? post.slugSv : post.slug;
-  return wanted === slug ? null : `/blog/${wanted}`;
+  return wanted === slug ? null : `/blogg/${wanted}`;
 }
 
 /**
@@ -505,7 +504,7 @@ export function getPathForLocale(pathname, locale) {
  */
 export function getForcedLocaleForPath(pathname) {
   const path = String(pathname ?? "").replace(/\/+$/, "");
-  const slug = path.startsWith("/blog/") ? path.slice("/blog/".length) : "";
+  const slug = path.startsWith("/blogg/") ? path.slice("/blogg/".length) : "";
   if (!slug) return null;
   return allBlogs.some((b) => b.slugSv === slug) ? "sv" : null;
 }

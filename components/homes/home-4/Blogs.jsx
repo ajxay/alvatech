@@ -34,7 +34,7 @@ export default function Blogs() {
                 </div>
                 <div>
                   <Link
-                    href={`/blog`}
+                    href={`/blogg`}
                     className="btn btn-sm lg:btn-md btn-primary rounded-default"
                     style={{ backgroundColor: "#84BA41", borderColor: "#84BA41" }}
                   >
@@ -56,7 +56,7 @@ export default function Blogs() {
                             alt={post.imgAlt}
                           />
                           <Link
-                            href={`/blog/${post.slug}`}
+                            href={`/blogg/${post.slug}`}
                             className="position-cover"
                             data-caption={post.imgAlt}
                           ></Link>
@@ -70,7 +70,7 @@ export default function Blogs() {
                           </Link>
                           <Link
                             className="text-none"
-                            href={`/blog/${post.slug}`}
+                            href={`/blogg/${post.slug}`}
                           >
                             <h3 className="post-title panel h5 lg:h4 m-0 ltr:pe-4 rtl:ps-4">
                               <span>{post.title}</span>
