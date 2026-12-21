@@ -691,14 +691,14 @@ export default function Sections() {
                       alt={post.title}
                     />
                     <Link
-                      href={`/blog/${post.slug}`}
+                      href={`/blogg/${post.slug}`}
                       className="position-cover"
                       data-caption={post.title}
                     ></Link>
                   </figure>
                   <header className="home13-posts__item-body">
                     <h3 className="home13-posts__item-title m-0">
-                      <Link className="text-none" href={`/blog/${post.slug}`}>
+                      <Link className="text-none" href={`/blogg/${post.slug}`}>
                         {post.title}
                       </Link>
                     </h3>

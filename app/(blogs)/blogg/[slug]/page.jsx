@@ -18,7 +18,7 @@ export async function generateMetadata(props) {
   if (!blogItem) {
     return {
       ...defaultSiteMetadata,
-      alternates: canonicalFor(`/blog/${slug}`),
+      alternates: canonicalFor(`/blogg/${slug}`),
     };
   }
 
@@ -29,12 +29,12 @@ export async function generateMetadata(props) {
   const alternates = blogItem.slugSv
     ? canonicalForLanguagePaths({
         current: onSwedishSlug
-          ? `/blog/${blogItem.slugSv}`
-          : `/blog/${blogItem.slug}`,
-        en: `/blog/${blogItem.slug}`,
-        sv: `/blog/${blogItem.slugSv}`,
+          ? `/blogg/${blogItem.slugSv}`
+          : `/blogg/${blogItem.slug}`,
+        en: `/blogg/${blogItem.slug}`,
+        sv: `/blogg/${blogItem.slugSv}`,
       })
-    : canonicalFor(`/blog/${blogItem.slug}`);
+    : canonicalFor(`/blogg/${blogItem.slug}`);
 
   const preferSwedish = onSwedishSlug || !blogItem.slugSv;
 
@@ -68,7 +68,7 @@ export default async function BlogPostPage(props) {
 
   // The Swedish slug is a real URL of its own, so it is served, not redirected.
   if (String(slug) !== blogItem.slug && !isSwedishSlug(blogItem, slug)) {
-    redirect(`/blog/${blogItem.slug}`);
+    redirect(`/blogg/${blogItem.slug}`);
   }
 
   return (

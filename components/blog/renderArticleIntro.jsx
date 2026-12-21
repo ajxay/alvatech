@@ -2352,7 +2352,7 @@ function HauntedShopifyStoreArticleIntro() {
         <li><b>SEO and conversion optimization:</b> once your store is fast, we help turn that speed into rankings and revenue.</li>
       </ul>
       <p className="mb-4">
-        Learn more about our <Link href="/services/custom-ecommerce-shopify-development-services">Shopify and e-commerce development services</Link> and our <Link href="/services/digital-marketing-services">digital marketing services</Link>, or read our guide on <Link href="/blog/byta-e-handelsplattform-10-tecken">when it is time to change e-commerce platform</Link>.
+        Learn more about our <Link href="/services/custom-ecommerce-shopify-development-services">Shopify and e-commerce development services</Link> and our <Link href="/services/digital-marketing-services">digital marketing services</Link>, or read our guide on <Link href="/blogg/byta-e-handelsplattform-tecken">when it is time to change e-commerce platform</Link>.
       </p>
 
       <h4 className="h4 xl:h3 mt-5 mb-2 xl:mb-3 " style={{ color: "#86BC40" }}>Frequently asked questions</h4>

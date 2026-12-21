@@ -16,7 +16,7 @@ export default function Nav() {
         <Link href={`/page-pricing`}>Pricing</Link>
       </li>
       <li>
-        <Link href={`/blog`}>Insights</Link>
+        <Link href={`/blogg`}>Insights</Link>
       </li>
       <li>
         <Link href={`/about-us`}>About</Link>

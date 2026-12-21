@@ -28,10 +28,10 @@
 
 ## Blog
 
-- [Blog Home](https://alvatech.se/blog): All articles and insights from Alvatech.
-- [Why Swedish Businesses Are Switching to Shopify — and When It's the Right Call](https://alvatech.se/blog/varfor-svenska-foretag-byter-till-shopify)
-- [The Best AI Tools for Shopify Store Owners](https://alvatech.se/blog/basta-ai-verktygen-for-shopify-butiksagare)
-- [Top Features of Salesforce Commerce Cloud for Online Stores](https://alvatech.se/blog/toppfunktioner-salesforce-commerce-cloud-webbutiker)
+- [Blog Home](https://alvatech.se/blogg): All articles and insights from Alvatech.
+- [Why Swedish Businesses Are Switching to Shopify — and When It's the Right Call](https://alvatech.se/blogg/svenska-foretag-byter-till-shopify)
+- [The Best AI Tools for Shopify Store Owners](https://alvatech.se/blogg/basta-ai-verktyg-shopify)
+- [Top Features of Salesforce Commerce Cloud for Online Stores](https://alvatech.se/blogg/salesforce-commerce-cloud-funktioner)
 
 ## Technology & Platforms
 

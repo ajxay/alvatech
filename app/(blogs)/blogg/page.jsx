@@ -5,7 +5,7 @@ import Newsletter from "@/components/blog/Newsletter";
 import Blogs1 from "@/components/blog/Blogs1";
 import { pageMetadataFor } from "@/data/pageMeta";
 
-export const metadata = pageMetadataFor("/blog");
+export const metadata = pageMetadataFor("/blogg");
 export default function BlogPage1() {
   return (
     <>

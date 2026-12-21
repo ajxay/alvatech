@@ -29,7 +29,7 @@ export default function Blogs5() {
                       <article className="post type-post panel vstack gap-3 rounded-3 p-2 pb-3 bg-secondary dark:bg-gray-800">
                         <Link
                           className="position-absolute top-0 ltr:start-0 rtl:end-0 m-3 fs-7 fw-bold text-none z-1 bg-primary text-white py-narrow px-1"
-                          href={`/blog`}
+                          href={`/blogg`}
                           style={{ borderRadius: 8 }}
                         >
                           {elm.category}
@@ -43,7 +43,7 @@ export default function Blogs5() {
                             alt="Top 5 reasons to invest in marketing"
                           />
                           <Link
-                            href={`/blog/${elm.slug}`}
+                            href={`/blogg/${elm.slug}`}
                             className="position-cover"
                             data-caption="Top 5 reasons to invest in marketing"
                           ></Link>
@@ -52,7 +52,7 @@ export default function Blogs5() {
                           <h3 className="h6 sm:h5 m-0 m-0">
                             <Link
                               className="text-none"
-                              href={`/blog/${elm.slug}`}
+                              href={`/blogg/${elm.slug}`}
                             >
                               {elm.title}
                             </Link>

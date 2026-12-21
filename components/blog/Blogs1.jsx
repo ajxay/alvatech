@@ -68,7 +68,7 @@ export default function Blogs1() {
                             alt="Maximizing your reach with marketing strategies"
                           />
                           <Link
-                            href={`/blog/${elm.slug}`}
+                            href={`/blogg/${elm.slug}`}
                             className="position-cover"
                             data-caption="Maximizing your reach with marketing strategies"
                           ></Link>
@@ -87,7 +87,7 @@ export default function Blogs1() {
                           <h3 className="h4 xl:h2 m-0 text-center m-0 lg:w-500px lg:m-auto">
                             <Link
                               className="text-none"
-                              href={`/blog/${elm.slug}`}
+                              href={`/blogg/${elm.slug}`}
                             >
                               {elm.title}
                             </Link>
@@ -122,7 +122,7 @@ export default function Blogs1() {
                           </p>
                           <Link
                             className="btn btn-text border-bottom d-inline-flex fs-7 lg:fs-6 sm:mt-2"
-                            href={`/blog/${elm.slug}`}
+                            href={`/blogg/${elm.slug}`}
                             style={{ color: "#86BC40" }}
                           >
                             {t("blog.continueReading")}
@@ -138,7 +138,7 @@ export default function Blogs1() {
                   <article className="post type-post panel vstack gap-3 rounded-3 p-2 pb-3 bg-secondary dark:bg-gray-800">
                     <Link
                       className="position-absolute top-0 ltr:start-0 rtl:end-0 m-3 fs-7 fw-bold text-none z-1 text-white py-narrow px-1"
-                      href={`/blog`}
+                      href={`/blogg`}
                       style={{ borderRadius: 8, backgroundColor: "#86BC40" }}
                     >
                       {elm.category}
@@ -152,7 +152,7 @@ export default function Blogs1() {
                         alt="Top 5 reasons to invest in marketing"
                       />
                       <Link
-                        href={`/blog/${elm.slug}`}
+                        href={`/blogg/${elm.slug}`}
                         className="position-cover"
                         data-caption="Top 5 reasons to invest in marketing"
                       ></Link>
@@ -161,7 +161,7 @@ export default function Blogs1() {
                       <h3 className="h5 xl:h4 m-0 text-center m-0">
                         <Link
                           className="text-none"
-                          href={`/blog/${elm.slug}`}
+                          href={`/blogg/${elm.slug}`}
                         >
                           {elm.title}
                         </Link>
