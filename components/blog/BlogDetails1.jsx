@@ -6,6 +6,7 @@ import { Gallery, Item } from "react-photoswipe-gallery";
 import { useTranslation } from "react-i18next";
 import renderArticleIntro from "./renderArticleIntro";
 import { blogsPosts4, localizePost } from "@/data/blogs";
+import { SITE_ORIGIN } from "@/data/pageMeta";
 import "./post-table.css";
 
 export default function BlogDetails1({ blogItem: rawBlogItem }) {
@@ -18,15 +19,16 @@ export default function BlogDetails1({ blogItem: rawBlogItem }) {
   const articleSlug =
     (isSv && rawBlogItem?.slugSv) || rawBlogItem?.slug || blogItem?.slug;
   const bestAiForShopifyArticle = articleId === 26 && !isSv;
-  const baseUrl = typeof window !== "undefined" ? window.location.origin : "";
-  const currentBlogUrl = `${baseUrl}/blog/${articleSlug}`;
+  // Built from the known site origin rather than window.location, so the server
+  // and the client render identical share URLs and the markup hydrates cleanly.
+  const currentBlogUrl = `${SITE_ORIGIN}/blog/${articleSlug}`;
   const encodedBlogUrl = encodeURIComponent(currentBlogUrl);
   const encodedBlogTitle = encodeURIComponent(blogItem?.title || "");
   const facebookShareUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodedBlogUrl}`;
   const xShareUrl = `https://x.com/intent/tweet?url=${encodedBlogUrl}&text=${encodedBlogTitle}`;
   const linkedInShareUrl = `https://www.linkedin.com/sharing/share-offsite/?url=${encodedBlogUrl}`;
   const pinterestShareUrl = `https://pinterest.com/pin/create/button/?url=${encodedBlogUrl}&media=${encodeURIComponent(
-    `${baseUrl}${blogItem?.imgSrc || ""}`
+    `${SITE_ORIGIN}${blogItem?.imgSrc || ""}`
   )}&description=${encodedBlogTitle}`;
   const emailShareUrl = `mailto:?subject=${encodedBlogTitle}&body=${encodeURIComponent(
     `Check out this article: ${currentBlogUrl}`

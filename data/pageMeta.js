@@ -1,6 +1,7 @@
 import metaSource from "../meta.json";
 
-const SITE_ORIGIN = "https://alvatech.se";
+/** Canonical origin of the public site; used for canonical, hreflang and share URLs. */
+export const SITE_ORIGIN = "https://alvatech.se";
 
 function buildPageMetaMap() {
   const map = new Map();
