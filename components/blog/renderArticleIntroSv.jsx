@@ -1834,6 +1834,343 @@ function VendreShopifyPlusMigrationArticleIntroSv() {
   );
 }
 
+function ShopifyPosSwedenArticleIntroSv() {
+  const comparison = [
+    ["Digital och fysisk försäljning", "Kan kräva separat integration", "Sammankopplad via Shopify"],
+    ["Lagerhantering", "Hanteras ofta separat", "Centraliserad över konfigurerade platser"],
+    ["Kundinformation", "Lagras vanligtvis i kassasystemet", "Sammankopplade kundprofiler"],
+    ["Betalningshantering", "Beroende av externa leverantörer", "Integrerat stöd för Shopify Payments"],
+    ["Swish-betalningar", "Beror på leverantören", "Tillgängligt för behöriga svenska handlare"],
+    ["Hantering av flera butiker", "Kan kräva ytterligare programvara", "Stöd direkt i Shopify"],
+    ["E-handelsintegration", "Kräver ofta tredjepartsverktyg", "Inbyggd Shopify-integration"],
+  ];
+  const plans = [
+    ["Betalningar i butik", "Ja", "Ja"],
+    ["Grundläggande kundhantering", "Ja", "Ja"],
+    ["Lagerhantering på flera platser", "Ja", "Ja"],
+    ["Avancerad försäljningsrapportering", "Begränsad", "Ja"],
+    ["Avancerade personalbehörigheter", "Begränsade", "Ja"],
+    ["Utökade funktioner för upphämtning i butik", "Begränsade", "Ja"],
+    ["Extra abonnemang per butik", "Nej", "Ja"],
+  ];
+
+  return (
+    <>
+      <p className="mb-4">
+        Att driva en fysisk butik parallellt med en e-handel kan vara en utmaning, särskilt när företag använder separata system för betalningar, lagerhantering, beställningar och kundinformation. I takt med att detaljhandeln utvecklas behöver företag lösningar som förenklar verksamheten utan att kompromissa med kundupplevelsen.
+      </p>
+      <p className="mb-4">
+        Den 9 december 2026 lanserade Shopify officiellt lokalt stöd för sitt kassasystem, Point of Sale (POS), i Sverige. Lanseringen innebär integrerade butiksbetalningar, stöd för Swish, kompatibel kassautrustning och funktioner som stödjer efterlevnaden av svenska kassaregisterkrav.
+      </p>
+      <p className="mb-5">
+        För svenska återförsäljare markerar detta ett viktigt steg mot en mer sammanhängande och effektiv detaljhandel.
+      </p>
+
+      <h4 className="h4 xl:h3 mt-5 mb-2 xl:mb-3 " style={{ color: "#86BC40" }}>Vad är Shopify POS?</h4>
+      <p className="mb-3">
+        Shopify POS (Point of Sale) är ett kassasystem som kopplar samman transaktioner i fysiska butiker med företagets e-handelsplattform i Shopify.
+      </p>
+      <p className="mb-3">
+        Med Shopifys kassasystem kan återförsäljare hantera försäljning, produkter, lager, beställningar och kundinformation från en centraliserad plattform. Systemet kan användas i fysiska butiker, pop-up-butiker, på marknader och på flera försäljningsställen.
+      </p>
+      <p className="mb-4">
+        I stället för att använda separata system för fysisk och digital försäljning hjälper Shopify POS företag att samla sin handelsverksamhet i en gemensam miljö.
+      </p>
+
+      <h4 className="h4 xl:h3 mt-5 mb-2 xl:mb-3 " style={{ color: "#86BC40" }}>Vad är nytt med Shopify POS i Sverige?</h4>
+      <p className="mb-4">
+        Shopifys svenska lansering introducerar flera funktioner som är anpassade efter lokala återförsäljares behov.
+      </p>
+
+      <p className="mb-2"><b>1. Integrerade betalningar med Shopify Payments</b></p>
+      <p className="mb-2">
+        Med Shopify Payments i Sverige kan återförsäljare ta emot kortbetalningar i fysiska butiker med kompatibla betalningsenheter, bland annat:
+      </p>
+      <ul className="list-disc list-inside mb-3 pl-5 marker:text-primary">
+        <li>Verifone Victa Mobile.</li>
+        <li>WisePad 3.</li>
+        <li>Tap to Pay på kompatibla iPhone-enheter.</li>
+        <li>Tap to Pay på kompatibla Android-enheter.</li>
+      </ul>
+      <p className="mb-4">
+        Det gör det möjligt för företag att hantera betalningar tillsammans med sin övriga Shopify-verksamhet.
+      </p>
+
+      <p className="mb-2"><b>2. Swish-integration</b></p>
+      <p className="mb-3">
+        En av de viktigaste nyheterna för svenska återförsäljare är det inbyggda stödet för Swish.
+      </p>
+      <p className="mb-3">
+        Med Shopify Swish-integration kan behöriga handlare erbjuda kunderna en välbekant mobil betalningsmetod i fysiska butiker. Kunderna kan genomföra sina köp genom att skanna en QR-kod och bekräfta betalningen.
+      </p>
+      <p className="mb-4">
+        För att aktivera Swish måste företaget uppfylla Shopify Payments behörighets- och verifieringskrav samt aktivera betalningsmetoden i sina POS-inställningar. Transaktionerna ska genomföras i svenska kronor (SEK).
+      </p>
+
+      <p className="mb-2"><b>3. Kompatibel kassautrustning</b></p>
+      <p className="mb-3">
+        Svenska företag kan köpa kompatibel kassautrustning via Shopifys utrustningsbutik.
+      </p>
+      <p className="mb-3">
+        Beroende på verksamhetens behov kan återförsäljare utrusta sina kassor med kompatibla kortläsare, streckkodsläsare, kvittoskrivare, kassalådor och surfplatteställ.
+      </p>
+      <p className="mb-4">
+        Det ger flexibilitet för allt från mindre, fristående butiker till etablerade butikskedjor.
+      </p>
+
+      <p className="mb-2"><b>4. Efterlevnad av svenska kassaregisterkrav</b></p>
+      <p className="mb-3">
+        Shopify har introducerat stöd för svenska kassaregisterkrav genom appen Comply SE, som är kostnadsfri.
+      </p>
+      <p className="mb-4">
+        När appen är korrekt konfigurerad hjälper den företag att registrera butikstransaktioner enligt lokala kassaregler. Företag måste genomföra nödvändiga installationer och registreringar innan försäljningen påbörjas.
+      </p>
+
+      <h4 className="h4 xl:h3 mt-5 mb-2 xl:mb-3 " style={{ color: "#86BC40" }}>Vilka fördelar erbjuder Shopify POS för svenska återförsäljare?</h4>
+
+      <h5 className="font-semibold text-dark mb-2">Centraliserad lagerhantering</h5>
+      <p className="mb-3">
+        Att hantera lager i flera försäljningskanaler kan leda till lagerskillnader, överförsäljning och förlorade försäljningsmöjligheter.
+      </p>
+      <p className="mb-4">
+        Med lagerhantering i Shopify kan företag följa produkttillgängligheten i både sin e-handel och sina fysiska butiker. Återförsäljare får bättre överblick över lagerflöden och kan fatta mer välgrundade beslut om inköp och lagerpåfyllning.
+      </p>
+
+      <h5 className="font-semibold text-dark mb-2">En sammanhängande kundupplevelse</h5>
+      <p className="mb-3">
+        Dagens konsumenter växlar ofta mellan digitala och fysiska shoppingmiljöer. De kan upptäcka en produkt online, besöka en fysisk butik för att se produkten och sedan genomföra köpet i en annan kanal.
+      </p>
+      <p className="mb-4">
+        Shopify POS stödjer en strategi för omnikanalhandel genom att koppla samman dessa kontaktpunkter. Beroende på abonnemang och konfiguration kan företag erbjuda tjänster som upphämtning av onlinebeställningar i butik och en mer enhetlig kundupplevelse.
+      </p>
+
+      <h5 className="font-semibold text-dark mb-2">Bättre försäljningsinsikter</h5>
+      <p className="mb-3">
+        Att förstå vilka produkter som säljer bäst, var kunderna handlar och när efterfrågan ökar är viktigt för detaljhandelns tillväxt.
+      </p>
+      <p className="mb-4">
+        Genom att samla försäljningsinformation kan företag identifiera köpmönster, följa produkternas försäljningsresultat och utveckla mer effektiva kampanjstrategier.
+      </p>
+
+      <h5 className="font-semibold text-dark mb-2">Enklare verksamhetsadministration</h5>
+      <p className="mb-3">
+        Separata plattformar innebär ofta manuell datainmatning, flera abonnemang och extra administrativt arbete.
+      </p>
+      <p className="mb-4">
+        Ett integrerat kassasystem för detaljhandel kan minska dubbelarbete, så att medarbetarna kan lägga mindre tid på att hantera olika system och mer tid på att hjälpa kunderna.
+      </p>
+
+      <h5 className="font-semibold text-dark mb-2">Enklare expansion</h5>
+      <p className="mb-3">
+        För varumärken som planerar att öppna fler butiker eller tillfälliga försäljningsställen erbjuder Shopify POS en plattform som stödjer verksamhet på flera platser.
+      </p>
+      <p className="mb-4">
+        Företag kan utöka sin fysiska närvaro utan att behöva etablera ett helt separat handelssystem för varje ny butik.
+      </p>
+
+      <h4 className="h4 xl:h3 mt-5 mb-2 xl:mb-3 " style={{ color: "#86BC40" }}>Shopify POS jämfört med traditionella kassasystem</h4>
+      <p className="mb-3">
+        Hur skiljer sig Shopify POS från ett traditionellt, fristående kassasystem?
+      </p>
+      <div className="table-responsive mb-3">
+        <table className="table table-bordered align-top mb-0">
+          <thead>
+            <tr>
+              <th scope="col">Funktion</th>
+              <th scope="col">Traditionellt kassasystem</th>
+              <th scope="col">Shopify POS</th>
+            </tr>
+          </thead>
+          <tbody>
+            {comparison.map(([funktion, traditionellt, shopify]) => (
+              <tr key={funktion}>
+                <th scope="row">{funktion}</th>
+                <td>{traditionellt}</td>
+                <td>{shopify}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="mb-4">
+        Olika leverantörer av kassasystem kan erbjuda olika funktioner. Vilken lösning som passar bäst beror på återförsäljarens befintliga system, budget och verksamhetsbehov.
+      </p>
+
+      <h4 className="h4 xl:h3 mt-5 mb-2 xl:mb-3 " style={{ color: "#86BC40" }}>Vad kostar Shopify POS i Sverige?</h4>
+      <p className="mb-3">Shopify erbjuder två nivåer av funktionalitet för fysisk försäljning.</p>
+      <div className="table-responsive mb-3">
+        <table className="table table-bordered align-top mb-0">
+          <thead>
+            <tr>
+              <th scope="col">Funktion</th>
+              <th scope="col">Inkluderade POS-funktioner</th>
+              <th scope="col">Shopify POS Pro</th>
+            </tr>
+          </thead>
+          <tbody>
+            {plans.map(([funktion, inkluderat, pro]) => (
+              <tr key={funktion}>
+                <th scope="row">{funktion}</th>
+                <td>{inkluderat}</td>
+                <td>{pro}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <p className="mb-3">
+        Grundläggande funktioner för fysisk försäljning ingår i betalda Shopify-abonnemang, medan Shopify POS Pro erbjuder ytterligare funktioner för företag med mer komplexa verksamhetsbehov.
+      </p>
+      <p className="mb-3">
+        Den totala kostnaden beror på Shopify-abonnemanget, betalningsavgifter, kassautrustning, antal butiker och eventuella ytterligare integrationer.
+      </p>
+      <p className="mb-4">
+        Återförsäljare kan besöka Shopifys svenska prissida för POS för aktuell prisinformation.
+      </p>
+
+      <h4 className="h4 xl:h3 mt-5 mb-2 xl:mb-3 " style={{ color: "#86BC40" }}>Vilka krav gäller för att använda Shopify POS i Sverige?</h4>
+      <p className="mb-3">
+        Innan företag börjar använda Shopify POS i en svensk fysisk butik är det viktigt att förstå de landsspecifika kraven.
+      </p>
+      <p className="mb-2">Dessa inkluderar:</p>
+      <ul className="list-disc list-inside mb-3 pl-5 marker:text-primary">
+        <li>Installera Shopify POS version 11.19 eller senare.</li>
+        <li>Säkerställa en stabil internetanslutning.</li>
+        <li>Konfigurera Comply SE och ansluta relevanta POS-enheter.</li>
+        <li>Registrera kassaregisterenheterna hos Skatteverket.</li>
+        <li>Ansluta en kvittoskrivare till varje kassaenhet.</li>
+        <li>Konfigurera butiksadresser, produktkategorier och skatteuppgifter korrekt.</li>
+      </ul>
+      <p className="mb-3">
+        Återförsäljare bör även känna till att transaktioner utan internetanslutning inte stöds i Sverige. Vid ett produktbyte måste en retur först registreras, följt av ett separat nytt köp. Returer måste dessutom kunna kopplas till det ursprungliga köpet.
+      </p>
+      <p className="mb-4">
+        Företagen ansvarar själva för att följa de regler som gäller för deras verksamhet.
+      </p>
+
+      <h4 className="h4 xl:h3 mt-5 mb-2 xl:mb-3 " style={{ color: "#86BC40" }}>Vilka företag bör överväga Shopify POS?</h4>
+      <p className="mb-2">
+        Lanseringen av lokalt stöd för Shopify POS skapar möjligheter för flera typer av svenska företag, bland annat:
+      </p>
+      <ul className="list-disc list-inside mb-3 pl-5 marker:text-primary">
+        <li>Mode- och klädbutiker.</li>
+        <li>Skönhets- och hudvårdsvarumärken.</li>
+        <li>Möbel- och inredningsföretag.</li>
+        <li>Elektronik- och specialbutiker.</li>
+        <li>Fristående butiker.</li>
+        <li>D2C-varumärken som öppnar fysiska butiker.</li>
+        <li>Företag med flera försäljningsställen.</li>
+        <li>E-handelsvarumärken som öppnar pop-up-butiker.</li>
+      </ul>
+      <p className="mb-4">
+        Lösningen är särskilt relevant för företag som redan använder Shopify och vill expandera till fysisk detaljhandel utan att skapa separata arbetsprocesser.
+      </p>
+
+      <h4 className="h4 xl:h3 mt-5 mb-2 xl:mb-3 " style={{ color: "#86BC40" }}>Så kommer du igång med Shopify POS i Sverige</h4>
+      <p className="mb-3">
+        Företag som överväger en Shopify POS-migrering kan följa dessa steg:
+      </p>
+
+      <p className="mb-2"><b>Steg 1: Utvärdera befintliga system</b></p>
+      <p className="mb-3">
+        Se över nuvarande kassasystem, e-handelsplattform, betalningsleverantörer och processer för lagerhantering.
+      </p>
+      <p className="mb-2"><b>Steg 2: Välj rätt Shopify POS-abonnemang</b></p>
+      <p className="mb-3">
+        Identifiera vilka funktioner verksamheten behöver, exempelvis personalhantering, rapportering och orderhantering.
+      </p>
+      <p className="mb-2"><b>Steg 3: Förbered företagets data</b></p>
+      <p className="mb-3">
+        Organisera produktkataloger, artikelnummer (SKU), kundregister och lagerinformation inför migreringen.
+      </p>
+      <p className="mb-2"><b>Steg 4: Konfigurera betalningar och kassautrustning</b></p>
+      <p className="mb-3">
+        Aktivera kompatibla betalningsmetoder, anslut kassautrustningen och testa kassafunktionerna.
+      </p>
+      <p className="mb-2"><b>Steg 5: Slutför konfigurationen för regelefterlevnad</b></p>
+      <p className="mb-3">
+        Konfigurera Comply SE, registrera relevanta enheter och kontrollera att kvittona innehåller den obligatoriska informationen.
+      </p>
+      <p className="mb-2"><b>Steg 6: Testa systemet och utbilda butikspersonalen</b></p>
+      <p className="mb-4">
+        Testa köp, returer, lageruppdateringar och betalningsflöden innan systemet lanseras i samtliga berörda butiker.
+      </p>
+
+      <h4 className="h4 xl:h3 mt-5 mb-2 xl:mb-3 " style={{ color: "#86BC40" }}>Så kan Alvatech hjälpa svenska företag med Shopify</h4>
+      <p className="mb-3">
+        Att introducera ett nytt kassasystem handlar om mer än att välja rätt programvara. Företag måste säkerställa att deras e-handelsplattform, lagerhantering, betalningar och interna processer fungerar effektivt tillsammans.
+      </p>
+      <p className="mb-3">
+        På Alvatech hjälper vi svenska företag att utveckla skalbara och integrerade handelslösningar som är anpassade efter verksamhetens behov.
+      </p>
+      <p className="mb-2">Våra tjänster inkluderar:</p>
+      <ul className="list-disc list-inside mb-3 pl-5 marker:text-primary">
+        <li>Skräddarsydd design och utveckling av Shopify-butiker.</li>
+        <li>Migrering från befintliga e-handelsplattformar.</li>
+        <li>Redesign och optimering av Shopify-butiker.</li>
+        <li>Integration av betalningslösningar och tredjepartssystem.</li>
+        <li>CRM- och ERP-integrationer.</li>
+        <li>Skräddarsydd automatisering av affärsprocesser.</li>
+        <li>Löpande teknisk support och underhåll.</li>
+      </ul>
+      <p className="mb-3">
+        Oavsett om ni är en etablerad återförsäljare som vill modernisera era befintliga system eller ett e-handelsföretag som förbereder er för att öppna er första fysiska butik, kan Alvatech hjälpa er att bygga den digitala infrastruktur som krävs för en sammanhängande handel.
+      </p>
+      <p className="mb-4">
+        Utforska våra <Link href="/services/custom-ecommerce-shopify-development-services">Shopify- och e-handelslösningar</Link> för att upptäcka hur vi kan hjälpa ert företag.
+      </p>
+
+      <h4 className="h4 xl:h3 mt-5 mb-2 xl:mb-3 " style={{ color: "#86BC40" }}>Vanliga frågor om Shopify POS i Sverige</h4>
+      <p className="mb-2"><b>1. När lanserades Shopify POS i Sverige?</b></p>
+      <p className="mb-3">
+        Shopify introducerade officiellt lokalt stöd för POS i Sverige den 9 december 2026, med integrerade betalningar, kompatibel kassautrustning och stöd för svenska kassaregisterkrav.
+      </p>
+      <p className="mb-2"><b>2. Stödjer Shopify POS Swish-betalningar i Sverige?</b></p>
+      <p className="mb-3">
+        Ja. Behöriga svenska handlare kan ta emot Swish-betalningar via Shopify POS efter att ha slutfört nödvändig verifiering och betalningskonfiguration.
+      </p>
+      <p className="mb-2"><b>3. Behöver jag Shopify Plus för att använda Shopify POS?</b></p>
+      <p className="mb-3">
+        Nej. Grundläggande POS-funktioner ingår i betalda Shopify-abonnemang. Företag som behöver avancerade detaljhandelsfunktioner kan välja Shopify POS Pro.
+      </p>
+      <p className="mb-2"><b>4. Fungerar Shopify POS utan internetanslutning i Sverige?</b></p>
+      <p className="mb-3">
+        Nej. Shopify POS kräver en aktiv internetanslutning för att genomföra butikstransaktioner i Sverige.
+      </p>
+      <p className="mb-2"><b>5. Kan jag använda Shopify POS i flera fysiska butiker?</b></p>
+      <p className="mb-3">
+        Ja. Shopify stödjer hantering av flera försäljningsställen, vilket gör det möjligt för företag att samordna lager, beställningar och försäljning mellan olika butiker.
+      </p>
+      <p className="mb-2"><b>6. Passar Shopify POS för små svenska företag?</b></p>
+      <p className="mb-3">
+        Ja. Shopify POS kan användas av fristående återförsäljare, småföretag och pop-up-butiker, liksom av större detaljhandelsföretag.
+      </p>
+      <p className="mb-2"><b>7. Kan Shopify POS integreras med CRM- och ERP-system?</b></p>
+      <p className="mb-3">
+        Ja. Beroende på vilka system företaget använder kan Shopify integreras med CRM- och ERP-system genom kompatibla appar, API:er eller skräddarsydda integrationer.
+      </p>
+      <p className="mb-2"><b>8. Kan Alvatech hjälpa mig att migrera min befintliga butik till Shopify?</b></p>
+      <p className="mb-4">
+        Ja. Alvatech erbjuder Shopify-migrering, skräddarsydd utveckling och systemintegrationer för att hjälpa företag att byta från befintliga e-handelsplattformar och skapa en sammanhängande handelsverksamhet.
+      </p>
+
+      <h4 className="h4 xl:h3 mt-5 mb-2 xl:mb-3 " style={{ color: "#86BC40" }}>Sammanfattning</h4>
+      <p className="mb-3">
+        Lanseringen av Shopify POS i Sverige ger återförsäljare nya möjligheter att utveckla hur de hanterar digital och fysisk handel.
+      </p>
+      <p className="mb-3">
+        Med stöd för lokala betalningsmetoder, integrerad lagerhantering och detaljhandelsanpassade funktioner kan företag skapa en mer sammanhängande shoppingupplevelse samtidigt som de förenklar sina interna processer.
+      </p>
+      <p className="mb-3">
+        I takt med att den svenska detaljhandeln fortsätter att utvecklas kan investeringar i integrerade handelslösningar hjälpa företag att bli mer flexibla, effektiva och bättre förberedda för framtida tillväxt.
+      </p>
+      <p className="mb-4">
+        Vill ni koppla samman er e-handel med era fysiska butiker? <Link href="/contact-us">Kontakta Alvatech</Link> och hitta rätt Shopify-lösning för ert företag.
+      </p>
+    </>
+  );
+}
+
 function DefaultArticleIntroSv() {
   return (
     <p>
@@ -4114,5 +4451,6 @@ export default function renderArticleIntroSv(articleId) {
   if (articleId === 42) return <AiDrivenErpArticleIntroSv />;
   if (articleId === 43) return <SeoAeoGeoArticleIntroSv />;
   if (articleId === 44) return <ZohoZiaArticleIntroSv />;
+  if (articleId === 45) return <ShopifyPosSwedenArticleIntroSv />;
   return <DefaultArticleIntroSv />;
 }

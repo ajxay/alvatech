@@ -1,5 +1,28 @@
 export const blogsPosts4 = [
   {
+    id: 45,
+    slug: "shopify-pos-sverige",
+    category: "Shopify",
+    imgSrc: "/assets/images/blog/shopify-pos-sverige.webp",
+    imgAlt: "Shopify POS in Sweden: Everything Retailers Need to Know",
+    imgCaption: "Shopify POS in Sweden: Everything Retailers Need to Know",
+    title: "Shopify POS in Sweden: Everything Retailers Need to Know",
+    titleSv: "Shopify POS i Sverige: Allt återförsäljare behöver veta",
+    authorImg: "/assets/images/avatars/01.png",
+    authorAlt: "Alva Tech",
+    desc: "Explore Shopify POS in Sweden, including Swish payments, retail hardware, cash register requirements, pricing and benefits for online and physical stores.",
+    descSv:
+      "Upptäck Shopify POS i Sverige, inklusive Swish-betalningar, kassautrustning, kassaregler, priser och fördelar för e-handel och fysiska butiker.",
+    authorName: "Alva Tech",
+    date: "Dec 23, 2026",
+    metaTitle: "Shopify POS in Sweden: A Complete Guide for Retailers",
+    metaTitleSv: "Shopify POS i Sverige: Komplett guide för återförsäljare",
+    metaDescription:
+      "Explore Shopify POS in Sweden, including Swish payments, retail hardware, cash register requirements, pricing and benefits for online and physical stores.",
+    metaDescriptionSv:
+      "Upptäck Shopify POS i Sverige, inklusive Swish-betalningar, kassautrustning, kassaregler, priser och fördelar för e-handel och fysiska butiker.",
+  },
+  {
     id: 44,
     slug: "zoho-zia-ai-effektivisera",
     category: "Business",
