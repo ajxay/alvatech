@@ -3,7 +3,7 @@ export const blogsPosts4 = [
     id: 45,
     slug: "shopify-pos-sverige",
     category: "Shopify",
-    imgSrc: "/assets/images/blog/shopify-pos-sverige.jpg",
+    imgSrc: "/assets/images/blog/shopify-pos-sverige.webp",
     imgAlt: "Shopify POS in Sweden: Everything Retailers Need to Know",
     imgCaption: "Shopify POS in Sweden: Everything Retailers Need to Know",
     title: "Shopify POS in Sweden: Everything Retailers Need to Know",
